@@ -1,0 +1,2 @@
+Welcome to the SHIKOKU-DESCRIPTION wiki!
+SHIKOKU INU COIN $SHIK is a decentralized community experiment. With a built in burn and redistribution function for give help to all breeds of dog, anyone willing to hold $SHIK may be save a dog life because we send a lot of help to Dog associations., we already got our nft underconstruction, already released our official wallet app on playstore, create a funny games for people get involved. future plan listing on exchanges. ![](https://ibb.co/M8rK93H)
